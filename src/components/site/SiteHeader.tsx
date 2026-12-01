@@ -15,7 +15,7 @@ export function SiteHeader() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-5">
         <a href="#topo" className="flex items-center gap-3">
-          <img src={logo.url} alt="Logo Mais Burguinho" width={48} height={48} className="size-12 rounded-full" />
+          <img src={logo} alt="Logo Mais Burguinho" width={48} height={48} className="size-12 rounded-full" />
           <span className="font-display text-xl uppercase leading-none">
             Mais <span className="text-cheese">Burguinho</span>
           </span>
